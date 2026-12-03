@@ -165,7 +165,7 @@ The following requests require human approval:
 Clone the repository
 
 ```bash
-git clone https://github.com/yakshithakuntamukkala/AI_Powered_Customer_Support_System.git
+git clone https://github.com/Brahmani-Sai/AI_Powered_Customer_Support_System.git
 ```
 
 Navigate to the project
